@@ -1,4 +1,4 @@
-# BSL Script Loader - loader for FelsCraft in this you could create a mod!
+# BSL Script Loader - loader for FelsCraft in this you could create a mod!(This guide for BSL 0.2)
 ## Регистация item для инвенторя
 вначале надо поместить в конец кода игры скрипты BSL,<br>
 затем создать алгоритм MODIFICATION<br>
@@ -6,11 +6,12 @@
 вот пример алгоритма MODIFICATION<br>
 алг MODIFICATION<br>
 нач<br>
-   BSL_REGISTER_ITEM(8,"butter")<br>
+   BSL_REGISTER_ITEM(8,"butter","yellow")<br>
 кон<br>
-в строчке BSL_REGISTER_ITEM(цел ID,лит NAME)<br>
+в строчке BSL_REGISTER_ITEM(цел ID,лит NAME,лит COLOR)<br>
 ID - от 8 до 16(по порядку)<br>
 NAME - имя для отображения<br>
+COLOR - цвет блока из доступных в соответствующей версии<br>
 <br>
 Далее ,после того как вы сделали эти действия в алгоритме Starter<br>
 допишите это:<br>
