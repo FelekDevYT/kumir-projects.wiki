@@ -1,24 +1,21 @@
-# BSL Script Loader - loader for FelsCraft in this you could create a mod!(This guide for BSL 0.3)
+# BSL Script Loader - loader for FelsCraft in this you could create a mod!(This guide for BSL 0.4)
 ## Регистация item для инвенторя
-WARNING!<br>
-In 0.3 add random generation of you block,this function is not stable .<br>
-Please not use this function!<br>
-<br>
 вначале надо поместить в конец кода игры скрипты BSL,<br>
 затем создать алгоритм MODIFICATION<br>
 и в нем писать код использую ТОЛЬКО сфункции BSL ,что бы не сломать игру<br>
 вот пример алгоритма MODIFICATION<br>
 алг MODIFICATION<br>
 нач<br>
-   BSL_REGISTER_ITEM(8,"butter","yellow")<br>
+   BSL_REGISTER_BLOCK(8,"butter","yellow")<br>
 кон<br>
-в строчке BSL_REGISTER_ITEM(цел ID,лит NAME,лит COLOR)<br>
+в строчке BSL_REGISTER_BLOCK(цел ID,лит NAME,лит COLOR)<br>
 ID - от 8 до 16(по порядку)<br>
 NAME - имя для отображения<br>
 COLOR - цвет блока из доступных в соответствующей версии<br>
 <br>
-Алгоритм BSL_GENERATION_BLOCK(цел ID,цел MAX_Y):<br>
-рандомно генерирует блок записанный в качестве Id,<br>
+## Алгоритм BSL_GENERATION_BLOCK(цел ID,цел MAX_Y,цел рандом1,цел рандом2):<br>
+рандомно(рандом1 и рандом2 числа генератора(для изменения шанса - изменяйте их))<br>
+генерирует блок записанный в качестве Id,<br>
 начиная с 0 и заканчивая MAX_Y<br>
 <br>
 Далее ,после того как вы сделали эти действия в алгоритме Starter<br>
