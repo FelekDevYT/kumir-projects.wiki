@@ -3,6 +3,7 @@
 WARNING!<br>
 In 0.3 add random generation of you block,this function is not stable .<br>
 Please not use this function!<br>
+<br>
 вначале надо поместить в конец кода игры скрипты BSL,<br>
 затем создать алгоритм MODIFICATION<br>
 и в нем писать код использую ТОЛЬКО сфункции BSL ,что бы не сломать игру<br>
