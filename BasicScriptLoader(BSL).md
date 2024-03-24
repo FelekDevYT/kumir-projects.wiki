@@ -1,0 +1,20 @@
+# BSL Script Loader - loader for FelsCraft in this you could create a mod!
+## Регистация item для инвенторя
+вначале надо поместить в конец кода игры скрипты BSL,<br>
+затем создать алгоритм MODIFICATION<br>
+и в нем писать код использую ТОЛЬКО сфункции BSL ,что бы не сломать игру<br>
+вот пример алгоритма MODIFICATION<br>
+алг MODIFICATION<br>
+нач<br>
+   BSL_REGISTER_ITEM(8,"butter")<br>
+кон<br>
+в строчке BSL_REGISTER_ITEM(цел ID,лит NAME)<br>
+ID - от 8 до 16(по порядку)<br>
+NAME - имя для отображения<br>
+<br>
+Далее ,после того как вы сделали эти действия в алгоритме Starter<br>
+допишите это:<br>
+Initialisation<br>
+Generation<br>
+MODIFICATION |||это и есть ваш алгоритм<br>
+цел с<br>
