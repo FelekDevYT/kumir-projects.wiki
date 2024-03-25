@@ -1,4 +1,4 @@
-# BSL Script Loader - loader for FelsCraft in this you could create a mod!(This guide for BSL 0.4)
+# BSL Script Loader - loader for FelsCraft in this you could create a mod!(This guide for BSL 0.5)
 ## Регистация item для инвенторя
 вначале надо поместить в конец кода игры скрипты BSL,<br>
 затем создать алгоритм MODIFICATION<br>
@@ -17,6 +17,14 @@ COLOR - цвет блока из доступных в соответствую�
 рандомно(рандом1 и рандом2 числа генератора(для изменения шанса - изменяйте их))<br>
 генерирует блок записанный в качестве Id,<br>
 начиная с 0 и заканчивая MAX_Y<br>
+<br>
+## Алгоритм BSL_GENERATION_BIOME(цел ID,цел ID2,цел BiomeType)<br>
+рандомно генерирует биом как в Alpha 0.3.4<br>
+ID - подземный блок(в classic - камень)<br>
+ID2 - наземный блок(в classic - трава)<br>
+BiomeType - тип биома<br>
+Возможные типы:<br>
+1 - plains type(как в оригинале биом pldins)<br>
 <br>
 Далее ,после того как вы сделали эти действия в алгоритме Starter<br>
 допишите это:<br>
